@@ -1,5 +1,7 @@
 # NovaStoreDB---E-Ticaret-Veritaban-Projesi
 
+## 📊 Veritabanı Şeması
+![NovaStoreDB Şeması](https://github.com/kadirppkr53/NovaStoreDB---E-Ticaret-Veritaban-Projesi/blob/main/Ads%C4%B1z.png?raw=true)
 
 # 🚀 NovaStoreDB - SQL Server E-Ticaret Database Project
 
